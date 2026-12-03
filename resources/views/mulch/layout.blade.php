@@ -19,8 +19,9 @@
 <body>
 <nav class="navbar navbar-expand bg-white border-bottom mb-4">
     <div class="container">
-        <a class="navbar-brand" href="{{ route('mulch.index') }}">Ґрунт – мульча</a>
+        <a class="navbar-brand" href="{{ route('tasks') }}">Ґрунт – мульча</a>
         <div class="navbar-nav">
+            <a class="nav-link" href="{{ route('tasks') }}">Задачі</a>
             <a class="nav-link" href="{{ route('mulch.index') }}">Новий розрахунок</a>
             <a class="nav-link" href="{{ route('mulch.article') }}">Експерименти статті</a>
         </div>
